@@ -1,0 +1,22 @@
+# Vivado / Vitis build & generated artifacts
+*.jou
+*.log
+*.str
+*.xpr
+*.bit
+*.bin
+*.xsa
+*.elf
+.Xil/
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+
+# OS & Editor files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
